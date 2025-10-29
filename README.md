@@ -38,19 +38,22 @@ The ESP32 controls sorting mechanisms or provides visual feedback.
 
     -   Create a virtual environment and activate it
 
-        ```python -m venv env
+        ```bash
+        python -m venv env
 
         ```
 
     -   Activate the virtual environment by
 
-        ```env\Scripts\activate
+        ```bash
+        env\Scripts\activate
 
         ```
 
     -   To start the server
 
-        ```python -m waste
+        ```bash
+        python -m waste
 
         ```
 
