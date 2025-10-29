@@ -1,4 +1,4 @@
-# 🌱 Smart Waste Classification System (FastAPI + ESP32)
+# Smart Waste Classification System (FastAPI + ESP32)
 
 This project implements a **real-time smart waste classification system** using **FastAPI**, **ESP32-CAM**, and **ESP32** microcontrollers.  
 The ESP32-CAM captures waste images and sends them to this FastAPI server via WebSocket.  
